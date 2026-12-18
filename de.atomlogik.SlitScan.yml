@@ -41,6 +41,11 @@ modules:
       - type: archive
         url: https://github.com/jbeder/yaml-cpp/archive/refs/tags/yaml-cpp-0.9.0.tar.gz
         sha256: 25cb043240f828a8c51beb830569634bc7ac603978e0f69d6b63558dadefd49a
+        x-checker-data:
+          type: anitya
+          project-id: 5284
+          stable-only: true
+          url-template: https://github.com/jbeder/yaml-cpp/archive/refs/tags/yaml-cpp-$version.tar.gz
 
   - name: libzip
     buildsystem: cmake-ninja
@@ -56,8 +61,12 @@ modules:
       - -DBUILD_DOC=OFF
     sources:
       - type: archive
-        url: https://github.com/nih-at/libzip/releases/download/v1.12.1/libzip-1.12.1.tar.xz
+        url: https://libzip.org/download/libzip-1.12.1.tar.xz
         sha256: c40062022a1963c80573d48f6070792297cecd7c6bffe3aefcac0d8b9bee8913
+        x-checker-data:
+          type: anitya
+          project-id: 10649
+          url-template: https://libzip.org/download/libzip-$version.tar.xz
 
   - name: opencv
     buildsystem: cmake-ninja
@@ -89,6 +98,11 @@ modules:
       - type: archive
         url: https://github.com/opencv/opencv/archive/refs/tags/5.1.0.tar.gz
         sha256: 638c1dae7e37e45afea21aa217dc667ad7cf57acc66cdf652c074f1e0e5ad6d2
+        x-checker-data:
+          type: anitya
+          project-id: 6615
+          stable-only: true
+          url-template: https://github.com/opencv/opencv/archive/$version.tar.gz
 
   - name: slit-scan
     buildsystem: cmake-ninja
@@ -102,3 +116,7 @@ modules:
         url: https://github.com/flajann2/slit-scan-cpp.git
         tag: v0.3.4
         commit: dedab20d513dbcaf4423e98f3a0b5a449f226b8c     
+        x-checker-data:
+          is-main-source: true
+          type: git
+          tag-pattern: ^v([\d.]+)$
