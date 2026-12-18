@@ -15,16 +15,8 @@ finish-args:
 
 cleanup:
   - /include
-  - /lib/pkgconfig
   - /lib/cmake
-  - /share/pkgconfig
-  - /share/aclocal
-  - /share/doc
-  - /share/man
-  - /share/gtk-doc
-  - /share/licenses/opencv5
-  - '*.la'
-  - '*.a'
+  - /lib/pkgconfig
 
 modules:
   - gtkmm.json
